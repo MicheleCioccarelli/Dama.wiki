@@ -39,4 +39,4 @@ All you have to do is type what the opponent should have done with "\*": if the 
 
     C5*B4 F4-G5
 
-This information can be accessed at any time by typing "aiuto", the instructions are in italian though.
+This information and a commands list can be accessed at any time by typing "aiuto", the instructions are in italian though.
