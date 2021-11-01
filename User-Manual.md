@@ -3,6 +3,8 @@ This guide is for newcomers, it is about the rules of the game and how to use th
 ## General rules
 The game is a 2-player game played on a 64-squares checkerboard, each player starts with 12 regular pieces: damine.
 
+The objective of the game is to leave the enemy with nothing but despair, which can be achieved either by eating all of their pieces or making them type "resign", a command for resigning (more info about commands later).
+
 The damina can only move diagonally by one square, and has to proceed forward. 
 It's objective is to get to the other side of the board without dying and eating as many enemy damine as possible in the process.
 
