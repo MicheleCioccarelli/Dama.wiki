@@ -35,8 +35,8 @@ Blowing a piece allows you to snipe an enemy soldier who was slacking off and to
 This means that if the opponent could have eaten one of your damine but didn't, you can "blow off the board" your opponent's piece which could have eaten one of yours.
 
 For example if the enemy's damina in in C5 could have eaten your damina in B4, but your opponent decided to move another piece, you can kill his damina in C5, and make another move/eat move.
-All you have to do is type what the opponent should have done with "\*": if the enemy had to C5xB4, you type C5\*B4, then you put a space and your other move.
+All you have to do is type what the opponent should have done with "\*": if the enemy had to C5xB4, you type C5\*B4, then you put a '_'and your other move.
 
-    C5*B4 F4-G5
+    C5*B4_F4-G5
 
 This information and a commands list can be accessed at any time by typing "aiuto", the instructions are in italian though.
