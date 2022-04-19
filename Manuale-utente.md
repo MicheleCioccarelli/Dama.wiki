@@ -13,7 +13,7 @@ Quando una damina assassina senza pietà un nemico avanza di 2 caselle invece ch
 
 Il gioco finisce quando un giocatore si arrende o non ha più mosse da fare
 
-###   Come fare le mosse
+##   Come fare le mosse
 Ci sono 3 tipi di mosse: `move` `eat` `blow`
 
 1) `move` Come puoi aver immaginato, si usa quando vuoi muovere uno dei tuoi pezzi.  
