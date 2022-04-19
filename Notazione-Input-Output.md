@@ -2,7 +2,7 @@
 Cio che il programma (Apium | CP) legge da input  
 `[FASE]:[COMANDO]`  
 
-Dove la FASE è la fase corrente della partita (rispetto alla procedura di input).  
+Dove la `FASE` è la fase corrente della partita (rispetto alla procedura di input).  
 Le fasi di input sono usate per differenziare i vari comandi. Non corrispondono alle fasi dell'interlocutore
 
 
@@ -13,3 +13,14 @@ Le fasi di input sono usate per differenziare i vari comandi. Non corrispondono 
 |2 ~ Fine gioco|[FINE] Lo ricevono tutti i programmi per finire correttamente<br />0 = Vince il Bianco<br />1 = Vince il Nero<br />3 = Patta|  
 
 Le notazioni di input sono completamente separate da quelle di Output
+
+
+
+## Output
+
+Cio che il programma (Apium | CP) produce in Output.  
+
+Un messaggio di output assume la forma
+`[FASE]:[COMANDO]`  
+
+Dove la `FASE` è la fase corrente della partita (rispetto alla fase di output), il `COMANDO` è una direttiva
