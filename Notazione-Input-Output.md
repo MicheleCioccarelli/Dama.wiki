@@ -24,3 +24,9 @@ Un messaggio di output assume la forma
 `[FASE]:[COMANDO]`  
 
 Dove la `FASE` è la fase corrente della partita (rispetto alla fase di output), il `COMANDO` è una direttiva
+
+|Fase|Comando|
+|:-----|:-----|
+|0 ~ Conferma Inizializzazione|[STATO] 0 = OK, 1 = ERRORE<br />Usato per confermare il colore e la correttezza<br />dell'inizializzazione del programma<br />Nel caso 1 si abortisce|
+|1 ~ Gioco|[MOSSA] La mossa è prodotta se:<br />I)  Il programma è bianco ed è la prima mossa, va prodotta automaticamente<br />II) In ogni altro caso la mossa in output è il fruttodella relazionea catena<br /> prodotta dall'interlocutore|
+|2 ~ Fine Gioco|[FINE] Prodotto da un programma quando non ha senso produrre la mossa<br /> perchè la partita è a uno stato terminale<br />0 = Vince il Bianco<br />1 = Vince il Nero<br />2 = Patta|
