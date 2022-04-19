@@ -1,12 +1,13 @@
-This guide is for newcomers, it is about the rules of the game and how to use the program.
+Questa è una guida per chi non ha mai giocato a dama, ci sono le regole e come usare il programma
 
-## General rules
-The game is a 2-player game played on a 64-squares checkerboard, each player starts with 12 regular pieces: damine.
+## Regole del gioco
+La dama si gioca in due su una scacchiera, ogni giocatore inizia con 12 `damine`  
 
-The objective of the game is to leave the enemy with nothing but despair, which can be achieved either by eating all of their pieces or making them type "resign", a command for resigning (more info about commands later).
+L'obiettivo del gioco è lasciare il nemico con niente a parte disperazione, ciò può essere fatto mangiando tutte le sue damine o facendogli scrivere `RESIGN` nella linea di comando  
 
-The damina can only move diagonally by one square, and has to proceed forward. 
-It's objective is to get to the other side of the board without dying and eating as many enemy damine as possible in the process.
+La damina si può muovere in diagonale di una casella e non può voltarsi
+La sua missione è arrivare dall'altra parte della scacchiera (senza morire e mangiando più nemici possibie) e diventare una `damona`
+
 
 When a damina mercilessly murders one of it's enemies it advances by 2 squares instead of the usual 1.
 Once it gets to the end it becomes a *damina on steroids*, a.k.a damone.
