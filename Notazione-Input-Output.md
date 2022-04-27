@@ -1,5 +1,5 @@
 ## Input  
-Cio che il programma (Apium | CP) legge da input  
+Cio che il programma di gioco legge da input  
 `[FASE]:[COMANDO]`  
 
 Dove la `FASE` è la fase corrente della partita (rispetto alla procedura di input).  
