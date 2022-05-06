@@ -8,5 +8,5 @@ If the piece is a damina the letter is lowercase. Uppercase for damone
 
 For example the BoardPos noatation for the starting position is:
 
-`wA1_wC1_wE1_wG1_wB2_wD2_wF2_wH2_wA3_wC3_wE3_wG3_bB6_bD6_bF6_bH6_bA7_bC7_bE7_bG7_bB8_bD8_bF8_bH8_`
+    wA1_wC1_wE1_wG1_wB2_wD2_wF2_wH2_wA3_wC3_wE3_wG3_bB6_bD6_bF6_bH6_bA7_bC7_bE7_bG7_bB8_bD8_bF8_bH8_
 
